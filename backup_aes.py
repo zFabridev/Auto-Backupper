@@ -7,8 +7,6 @@ Comprime carpetas en archivos .zip y los cifra con AES-256 (a través de
 Fernet/cryptography, derivando la clave de una contraseña con PBKDF2).
 Las carpetas origen/destino se configuran en un config.json. Incluye
 también el comando inverso para descifrar y restaurar un backup.
-
-Autor: Generado con ayuda de Claude (Anthropic)
 Licencia: MIT
 """
 
